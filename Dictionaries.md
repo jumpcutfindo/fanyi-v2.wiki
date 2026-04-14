@@ -1,6 +1,6 @@
 Fanyi provides the ability for users to make use of custom dictionaries to override translations. When a custom dictionary is present in Fanyi, during the translation step, Fanyi will look through these dictionaries and attempt to map words to their corresponding phrases.
 
-# Dictionaries
+# Custom dictionaries
 
 | Dictionary | Description | Last updated |
 | ---------- | ----------- | ------------ |
