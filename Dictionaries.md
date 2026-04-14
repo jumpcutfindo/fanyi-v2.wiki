@@ -3,7 +3,7 @@ Fanyi provides the ability for users to make use of custom dictionaries to overr
 # Custom dictionaries
 
 | Dictionary | Description | Last updated |
-| ---------- | ----------- | ------------ |
+| :---------- | :----------- | :------------ |
 | [Genshin Impact](https://github.com/user-attachments/files/26714847/genshin.json) | Contains character, place and object names from the game | 2026-04-14 |
 
 # How to install a dictionary
