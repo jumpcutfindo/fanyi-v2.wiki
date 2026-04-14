@@ -1,3 +1,6 @@
+<img width="845" height="356" alt="image" src="https://github.com/user-attachments/assets/a38695dc-7547-4d40-8db0-ddeba918fe6d" />
+_Example of custom Genshin Impact dictionary translation_
+
 Fanyi provides the ability for users to make use of custom dictionaries to override translations. When a custom dictionary is present in Fanyi, during the translation step, Fanyi will look through these dictionaries and attempt to map words to their corresponding phrases.
 
 # Custom dictionaries
