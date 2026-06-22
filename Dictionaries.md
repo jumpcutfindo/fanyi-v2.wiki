@@ -15,7 +15,8 @@ _Example of custom Genshin Impact dictionary translation_
 
 | Dictionary | Description | Last updated |
 | :---------- | :----------- | :------------ |
-| [Genshin Impact](https://github.com/user-attachments/files/26714847/genshin.json) | Contains character, place and object names from the game | 2026-04-14 |
+| [Genshin Impact](https://github.com/user-attachments/files/29210606/genshin.json) | Contains character, place and object names from the game | 2026-06-22 |
+
 
 # How to install a dictionary
 
