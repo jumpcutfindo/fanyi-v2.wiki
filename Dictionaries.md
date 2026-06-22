@@ -10,12 +10,11 @@ When a custom dictionary is present in Fanyi, during the translation step, Fanyi
 
 _Example of custom Genshin Impact dictionary translation_
 
-
 # Custom dictionaries
 
 | Dictionary | Description | Last updated |
 | :---------- | :----------- | :------------ |
-| [Genshin Impact](https://github.com/user-attachments/files/29210606/genshin.json) | Contains character, place and object names from the game | 2026-06-22 |
+| [Genshin Impact](https://github.com/user-attachments/files/29211671/genshin.json) | Contains character, place and object names from the game | 2026-06-22 |
 
 
 # How to install a dictionary
